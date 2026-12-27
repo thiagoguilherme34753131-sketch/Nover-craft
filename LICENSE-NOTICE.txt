@@ -1,0 +1,8 @@
+NOVER CRAFT Starter Kit
+
+Este pacote contém scripts e documentação originais para preparar uma compilação personalizada.
+O motor Amethyst NÃO está incluído neste ZIP; ele será obtido diretamente do repositório oficial.
+
+Amethyst-Android declara GNU LGPL v3. Ao modificar ou redistribuir o motor, preserve os avisos
+de copyright, disponibilize o código-fonte correspondente conforme a LGPL e cumpra todas as
+condições aplicáveis. Consulte o arquivo LICENSE do repositório oficial.
